@@ -1,5 +1,10 @@
+## Foto original
+
 <p align="center">
 <img width="704" height="469" alt="image" src="https://github.com/user-attachments/assets/fa48e5e5-7e92-4359-9843-3188ce2c040d" />
+
+## Foto editada
+  
 <p align="center">
 <img width="704" height="469" alt="image" src="https://github.com/user-attachments/assets/0e70a2fe-f688-468f-be97-4a2679091868" />
 
