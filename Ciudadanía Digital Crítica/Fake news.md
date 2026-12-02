@@ -4,7 +4,12 @@ Cuando tenias el veredicto, debias de justificarlo lo mejor posible indicando en
 
 **1.- Un tiburón en una calle inundada**
 
+<img width="446" height="450" alt="image" src="https://github.com/user-attachments/assets/4618be5f-e84f-4821-b399-cd560d769026" />
+
 El “Hurricane Shark” es un bulo de internet de 2011 que se originó en Reddit. Fue un montaje digital falso. Esto pasó por las grandes inundaciones que pasaban por un huracán. Fue desmentido por Snopes.com y Toronto Star, en realidad son dos imagenes juntas, la imagen del tiburón real fue sacada en 2005:
+
+<img width="489" height="330" alt="image" src="https://github.com/user-attachments/assets/4cca3d44-aeb3-4a1a-9ee6-867144dd4f0b" />
+
 
 **2.- Una supuesta bebida comercial elimina el plástico del organismo**
 
@@ -14,7 +19,11 @@ No existe ninguna bebida comercial capaz de eliminar el plástico o los micropl�
 
 Esta imagen es de una página web japonesa del 2006 ( https://conscious.exblog.jp/4020921 )
 
+<img width="458" height="315" alt="image" src="https://github.com/user-attachments/assets/99994819-b3b4-4109-9fa5-b0d619cbb5e1" />
+
 **4.- Barco volando sobre el puerto de Barcelona**
+
+<img width="662" height="438" alt="image" src="https://github.com/user-attachments/assets/0a27bf03-37c6-431f-997c-5aaf7dd882cd" />
 
 Un buque portacontenedores parece flotar en el aire frente al puerto de Barcelona debido a una conocida ilusión óptica llamada “espejismo superior” o efecto “Fata Morgana”. En realidad es el mar.
 
@@ -34,6 +43,9 @@ El hielo común no puede arder por sí mismo, pero el video viral probablemente 
 
 **8.- Ataque con misiles iraníes**
 
+<img width="465" height="307" alt="image" src="https://github.com/user-attachments/assets/2629bc70-f9dd-4f53-aa99-9fea096fb943" />
+
+
 Esta es una foto bastante usada en distintas noticias sobre los medios estatales iraníes en julio de 2008. Resulta que está modificada con PhotoShop. El retoque fue descubierto rápidamente por expertos en fotografía como New York Times y Al Jareza. Fue alterada para ocultar que uno de los misiles fallo en la plataforma de lanzamiento.
 
 **9.- Las vacas que sobrevivieron a un incendio junto a un árbol**
@@ -51,6 +63,9 @@ Es un bulo. La queja no es real y proviene de una cuenta de Twitter de carácter
 https://www.elmundo.es/internacional/2014/09/23/5420b346ca4741d5288b4573.html
 
 **12. Una fotografía de un gato de tamaño extraordinario**
+
+![Uploading image.png…]()
+
 
 Una imagen viral muestra un gato aparentemente tan grande como un perro enorme.
 Reto: averiguar si el tamaño es real, si la perspectiva engaña o si la imagen ha sido manipulada.
