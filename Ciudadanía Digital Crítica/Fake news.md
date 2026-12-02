@@ -64,8 +64,7 @@ https://www.elmundo.es/internacional/2014/09/23/5420b346ca4741d5288b4573.html
 
 **12. Una fotografía de un gato de tamaño extraordinario**
 
-![Uploading image.png…]()
-
+<img width="466" height="623" alt="image" src="https://github.com/user-attachments/assets/a3f78334-8166-4f33-aa93-75cf98b2ed3d" />
 
 Una imagen viral muestra un gato aparentemente tan grande como un perro enorme.
 Reto: averiguar si el tamaño es real, si la perspectiva engaña o si la imagen ha sido manipulada.
